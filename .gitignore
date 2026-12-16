@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+data/job_skills.csv
+data/linkedin_job_postings.csv
+data/job_summary.csv
+data/raw_jobs.csv
+data/clean_jobs.csv

@@ -1,0 +1,149 @@
+Skill_1,Skill_2,Job_Count
+python,sql,37
+data analysis,excel,29
+java,python,26
+java,sql,24
+data analysis,sql,22
+aws,python,22
+java,javascript,20
+aws,java,20
+aws,azure,19
+html,javascript,18
+machine learning,python,18
+css,html,18
+aws,sql,17
+css,javascript,17
+machine learning,sql,13
+c++,python,13
+data analysis,python,13
+python,r,13
+javascript,sql,12
+aws,javascript,12
+javascript,python,12
+aws,docker,12
+data analysis,machine learning,11
+r,sql,11
+docker,python,10
+sql,tableau,10
+azure,sql,9
+azure,python,9
+excel,sql,8
+c#,javascript,8
+linux,python,8
+c#,python,8
+data analysis,tableau,8
+python,tableau,8
+docker,java,8
+c++,java,8
+azure,java,8
+html,java,8
+java,machine learning,7
+data analysis,java,7
+css,java,7
+c#,html,7
+c#,css,7
+c#,java,6
+java,linux,6
+aws,linux,6
+c++,linux,6
+aws,machine learning,5
+azure,machine learning,5
+html,sql,5
+azure,javascript,5
+git,javascript,5
+docker,javascript,5
+git,java,5
+git,linux,5
+aws,git,5
+c#,c++,5
+aws,html,5
+aws,css,5
+machine learning,r,5
+data analysis,r,5
+aws,data analysis,4
+javascript,machine learning,4
+docker,sql,4
+c++,sql,4
+git,sql,4
+css,sql,4
+c#,sql,4
+linux,sql,4
+git,python,4
+html,python,4
+css,docker,4
+azure,docker,4
+excel,tableau,4
+docker,linux,4
+css,git,4
+git,html,4
+docker,html,4
+java,r,4
+c++,data analysis,3
+c++,machine learning,3
+power bi,sql,3
+data analysis,javascript,3
+css,python,3
+machine learning,tableau,3
+r,tableau,3
+aws,tableau,3
+azure,git,3
+c#,git,3
+c++,git,3
+azure,html,3
+azure,css,3
+aws,r,3
+css,data analysis,2
+linux,machine learning,2
+mongodb,python,2
+excel,python,2
+java,tableau,2
+javascript,tableau,2
+power bi,tableau,2
+javascript,power bi,2
+html,power bi,2
+css,power bi,2
+azure,linux,2
+docker,git,2
+aws,c++,2
+machine learning,mongodb,2
+javascript,mongodb,2
+java,mongodb,2
+data analysis,html,2
+aws,c#,2
+azure,c#,2
+c#,data analysis,1
+azure,data analysis,1
+excel,machine learning,1
+css,machine learning,1
+c#,machine learning,1
+git,machine learning,1
+mongodb,sql,1
+power bi,python,1
+c++,docker,1
+c#,docker,1
+data analysis,docker,1
+html,tableau,1
+css,tableau,1
+excel,java,1
+machine learning,power bi,1
+azure,power bi,1
+c#,power bi,1
+excel,power bi,1
+data analysis,power bi,1
+linux,power bi,1
+data analysis,linux,1
+javascript,linux,1
+data analysis,git,1
+aws,mongodb,1
+azure,mongodb,1
+html,mongodb,1
+css,mongodb,1
+c#,mongodb,1
+c++,html,1
+excel,r,1
+c++,r,1
+azure,r,1
+javascript,r,1
+power bi,r,1
+html,r,1
+css,r,1
